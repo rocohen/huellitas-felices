@@ -1,0 +1,34 @@
+# Dependencias
+node_modules
+npm-debug.log*
+
+# Archivos de entorno 
+.env
+.env.local
+.env.development
+.env.production
+
+# Logs
+logs
+*.log
+
+# Archivos temporales
+.tmp
+.cache
+
+# Archivos de desarrollo
+.git
+.gitignore
+README.md
+.eslintrc*
+
+# Tests
+coverage/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Docker
+Dockerfile
+docker-compose*.yml
